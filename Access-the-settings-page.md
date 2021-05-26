@@ -1,1 +1,1 @@
-Click on the <img alt="cursor icon" width="3cm" height="3cm" src="https://pythack.github.io/Selection-customizer/icon.png"/> button on the rightside toolbar. 
+Click on the <img alt="cursor icon" width="20" height="20" src="https://pythack.github.io/Selection-customizer/icon.png"/> button on the rightside toolbar. 
