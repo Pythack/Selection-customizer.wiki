@@ -3,6 +3,6 @@ Welcome to the Selection-customizer wiki!
 In this wiki, you will find out how to customize your text selection with this addon. 
 
 # Table of contents
-1. []()
+1. [Access the settings page](https://github.com/Pythack/Selection-customizer/wiki/Access-the-settings-page)
 2. []()
 3. []()
