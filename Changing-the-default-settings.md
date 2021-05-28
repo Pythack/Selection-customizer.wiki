@@ -7,3 +7,6 @@ To change the color values, you can use :
 * The rgb color _e.g:rgb(255, 0, 0)_
 
 **You can also use rgba for exemple to have a transparent background _e.g:rgba(0, 115, 255, 0.3)_**
+# Using the text shadow
+To use the text shadow, you first have to check the _Activate text shadow_ checkbox
+Then you can change the color of the text shadow, and the blur level by scrolling in the input. 
